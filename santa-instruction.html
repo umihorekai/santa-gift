@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎅 サンタからのメッセージ</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Hiragino Kaku Gothic Pro', 'Meiryo', sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+        
+        .container {
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            max-width: 500px;
+            width: 100%;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            text-align: center;
+            animation: slideIn 0.6s ease-out;
+        }
+        
+        @keyframes slideIn {
+            from {
+                opacity: 0;
+                transform: translateY(-30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .santa-icon {
+            font-size: 80px;
+            margin-bottom: 20px;
+            animation: bounce 1s infinite;
+        }
+        
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+        
+        h1 {
+            color: #333;
+            margin-bottom: 20px;
+            font-size: 28px;
+        }
+        
+        .message {
+            color: #666;
+            margin-bottom: 30px;
+            font-size: 16px;
+            line-height: 1.8;
+        }
+        
+        .step {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 12px;
+            margin: 20px 0;
+            text-align: left;
+        }
+        
+        .step-number {
+            display: inline-block;
+            width: 30px;
+            height: 30px;
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            color: white;
+            border-radius: 50%;
+            text-align: center;
+            line-height: 30px;
+            font-weight: bold;
+            margin-right: 10px;
+        }
+        
+        .step-content {
+            display: inline-block;
+            vertical-align: middle;
+            color: #333;
+            font-size: 16px;
+        }
+        
+        .highlight {
+            background: #fff3cd;
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-weight: bold;
+            color: #856404;
+        }
+        
+        .stars {
+            font-size: 30px;
+            margin: 20px 0;
+        }
+        
+        .gift-emoji {
+            font-size: 50px;
+            margin: 20px 0;
+        }
+        
+        .arrow {
+            font-size: 40px;
+            color: #f5576c;
+            margin: 15px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="santa-icon">🎅</div>
+        <h1>メリークリスマス！🎄</h1>
+        <p class="message">
+            サンタさんからの特別なプレゼントが<br>
+            あなたのスマホに届いています！
+        </p>
+        
+        <div class="stars">⭐⭐⭐</div>
+        
+        <div class="step">
+            <span class="step-number">1</span>
+            <span class="step-content">
+                スマホの<span class="highlight">ダウンロードフォルダ</span>を開く
+            </span>
+        </div>
+        
+        <div class="arrow">↓</div>
+        
+        <div class="step">
+            <span class="step-number">2</span>
+            <span class="step-content">
+                <span class="highlight">santa-gift.html</span> を見つける
+            </span>
+        </div>
+        
+        <div class="arrow">↓</div>
+        
+        <div class="step">
+            <span class="step-number">3</span>
+            <span class="step-content">
+                ファイルをタップして開く
+            </span>
+        </div>
+        
+        <div class="gift-emoji">🎁</div>
+        
+        <p class="message" style="margin-top: 30px; color: #f5576c; font-weight: bold;">
+            素敵なプレゼントが待っています！✨
+        </p>
+    </div>
+</body>
+</html>
